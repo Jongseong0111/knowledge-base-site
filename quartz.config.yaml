@@ -209,10 +209,17 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        GitHub: https://github.com/Jongseong0111/knowledge-base
   - source: github:quartz-community/recent-notes
-    enabled: false
+    enabled: true # Chirpy의 "최근 업데이트" 느낌 — 우측에 최근 갱신 개념
+    options:
+      title: 최근 업데이트
+      limit: 7
+      showTags: false
+      linkToMore: false
+    layout:
+      position: right
+      priority: 30
   - source: github:quartz-community/spacer
     enabled: true
     options: {}
