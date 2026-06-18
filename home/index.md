@@ -8,15 +8,15 @@ title: Knowledge Base
 
 ## 들어가기
 
-- [[concepts/_index|개념 인덱스]]
+- [[concepts|개념 전체 보기]]
 - [[maps/orphans|고아 노드]] · [[maps/aliases|별칭]] · [[maps/source-concept|출처→개념]] · [[maps/concept-source|개념→출처]]
 
 ## 카테고리
 
-- [[concepts/k8s/_index|k8s]]
-- [[concepts/infra/_index|infra]]
-- [[concepts/distributed-systems/_index|distributed-systems]]
-- [[concepts/networking/_index|networking]]
-- [[concepts/aws/_index|aws]]
-- [[concepts/database/_index|database]]
-- [[concepts/language/_index|language]]
+- [[concepts/k8s|k8s]]
+- [[concepts/infra|infra]]
+- [[concepts/distributed-systems|distributed-systems]]
+- [[concepts/networking|networking]]
+- [[concepts/aws|aws]]
+- [[concepts/database|database]]
+- [[concepts/language|language]]

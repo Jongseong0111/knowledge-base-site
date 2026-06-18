@@ -16,33 +16,34 @@ configuration:
     - .idea
     - archive-local
     - "**/.gitkeep"
+    - "**/_index.md" # 폴더 인덱스는 Quartz 자동 폴더페이지에 맡김 (탐색기에 "_index" 안 뜨게)
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: IBM Plex Sans KR
+      body: IBM Plex Sans KR
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#ffffff"
+        lightgray: "#e9e9ee"
+        gray: "#9a9aa6"
+        darkgray: "#34343c"
+        dark: "#141417"
+        secondary: "#4f46e5"
+        tertiary: "#7c6cf0"
+        highlight: rgba(79, 70, 229, 0.07)
+        textHighlight: "#fdf2a988"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#16161a"
+        lightgray: "#2a2a32"
+        gray: "#5d5d6b"
+        darkgray: "#c7c7d1"
+        dark: "#f3f3f6"
+        secondary: "#a5b4fc"
+        tertiary: "#c4b5fd"
+        highlight: rgba(165, 180, 252, 0.1)
         textHighlight: "#b3aa0288"
 plugins:
   - source: github:quartz-community/created-modified-date
