@@ -52,6 +52,12 @@ configuration:
         highlight: rgba(165, 180, 252, 0.1)
         textHighlight: "#b3aa0288"
 plugins:
+  - source: github:saberzero1/quartz-themes
+    enabled: true
+    options:
+      theme: notion-style
+      mode: both
+    order: 95
   - source: github:quartz-community/created-modified-date
     enabled: true
     options:
