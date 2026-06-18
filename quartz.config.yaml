@@ -8,6 +8,7 @@ configuration:
     provider: null
   locale: ko-KR
   baseUrl: jongseong0111.github.io/knowledge-base-site
+  # 공개: concepts/ + sources/ 만. 나머지(KB 관리용 도구)는 전부 숨김.
   ignorePatterns:
     - private
     - templates
@@ -15,6 +16,11 @@ configuration:
     - .claude
     - .idea
     - archive-local
+    - _schemas
+    - docs
+    - drafts
+    - maps
+    - README.md
     - "**/.gitkeep"
     - "**/_index.md" # 폴더 인덱스는 Quartz 자동 폴더페이지에 맡김 (탐색기에 "_index" 안 뜨게)
   theme:
@@ -121,7 +127,7 @@ plugins:
   - source: github:quartz-community/og-image
     enabled: true
   - source: github:quartz-community/cname
-    enabled: true
+    enabled: false # 커스텀 도메인 없음. github.io 프로젝트 페이지엔 CNAME 있으면 배포 깨짐.
   - source: github:quartz-community/canvas-page
     enabled: true
   - source: github:quartz-community/content-page

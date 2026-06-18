@@ -9,7 +9,7 @@ title: Knowledge Base
 ## 들어가기
 
 - [[concepts|개념 전체 보기]]
-- [[maps/orphans|고아 노드]] · [[maps/aliases|별칭]] · [[maps/source-concept|출처→개념]] · [[maps/concept-source|개념→출처]]
+- [[sources|출처 노트]]
 
 ## 카테고리
 
